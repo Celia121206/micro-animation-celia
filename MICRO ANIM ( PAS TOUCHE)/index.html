@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Slides Animées</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="slider">
+
+  <!-- SLIDE 1 -->
+  <div class="slide active" id="slide1">
+    <div class="draw-container">
+
+      <svg class="line-svg" viewBox="0 0 800 200">
+        <path id="drawPath" d="M50 100 Q 400 100 750 100" />
+      </svg>
+
+      <!-- ✅ AJOUT ID IMPORTANT -->
+      <svg class="pencil" id="pencil" viewBox="0 0 100 100">
+        <rect x="10" y="40" width="60" height="20" fill="#F4C542"/>
+        <rect x="70" y="40" width="10" height="20" fill="#C0C0C0"/>
+        <rect x="80" y="40" width="10" height="20" fill="#FF8FA3"/>
+        <polygon points="10,40 0,50 10,60" fill="#D2A679"/>
+        <polygon points="0,50 5,47 5,53" fill="#000"/>
+      </svg>
+
+    </div>
+  </div>
+
+<div class="slide" id="slide2">
+  <div class="plane-container">
+
+    <!-- TRAJET ∞ -->
+    <svg class="plane-path" viewBox="0 0 800 500">
+      <path id="infinityPath"
+  d="M100,250
+     C100,50 300,50 400,250
+     C500,450 700,450 700,250
+     C700,50 500,50 400,250
+     C300,450 100,450 100,250" />
+    </svg>
+
+    <!-- AVION -->
+    <svg class="paper-plane" id="plane" viewBox="0 0 200 200">
+      <polygon points="10,100 190,40 130,100" fill="#A8D5BA"/>
+      <polygon points="10,100 130,100 190,160" fill="#7FBFA0"/>
+      <polygon points="10,100 130,100 90,120" fill="#5FAF8D"/>
+      <polygon points="90,120 130,100 190,160" fill="#4A9E7A"/>
+    </svg>
+
+  </div>
+</div>
+
+  <!-- SLIDE 3 -->
+  <div class="slide" id="slide3">
+    <div class="clock">
+      <div class="hand hour"></div>
+      <div class="hand minute"></div>
+      <div class="hand second"></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- CONTROLES -->
+<div class="controls">
+  <button onclick="prevSlide()">◀</button>
+  <button onclick="nextSlide()">▶</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
